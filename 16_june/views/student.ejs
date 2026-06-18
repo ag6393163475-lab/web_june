@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Data</title>
+</head>
+
+<body>
+
+<h1>Students Data Profile</h1>
+
+<% if (allstudent && allstudent.length > 0) { %>
+
+    <% allstudent.forEach((element) => { %>
+
+        <h2>Name: <%= element.name %></h2>
+
+        <h2>Age: <%= element.age %></h2>
+
+        <h2>Course: <%= element.course %></h2>
+
+        <hr>
+
+    <% }) %>
+
+<% } else { %>
+
+    <h2>No student data found</h2>
+
+<% } %>
+
+</body>
+
+</html>
