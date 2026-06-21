@@ -1,8 +1,0 @@
-{
-  "dependencies": {
-    "express": "^5.2.1",
-    "mongoose": "^9.7.0",
-    "mongosh": "^2.8.3",
-    "moongoose": "^0.0.5"
-  }
-}

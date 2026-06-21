@@ -1,0 +1,100 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Students Data</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(to right,#74ebd5,#9face6);
+    min-height:100vh;
+    padding:40px;
+}
+
+.heading{
+    text-align:center;
+    color:white;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    margin:10px 0;
+    color:#333;
+}
+
+.empty{
+    text-align:center;
+    color:white;
+    font-size:28px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1 class="heading">Students Data Profile</h1>
+
+<div class="container">
+
+<% if (allstudent && allstudent.length > 0) { %>
+
+    <% allstudent.forEach((element) => { %>
+
+        <div class="card">
+
+            <h2>Name: <%= element.name %></h2>
+
+            <h2>Age: <%= element.age %></h2>
+
+            <h2>Course: <%= element.course %></h2>
+            <a href="/delete/<%=element._id%>"Delete</a>
+            <a href="">edit</a>
+
+        </div>
+
+    <% }) %>
+
+<% } else { %>
+
+    <h2 class="empty">No student data found</h2>
+
+<% } %>
+
+</div>
+
+</body>
+
+</html>
+```
